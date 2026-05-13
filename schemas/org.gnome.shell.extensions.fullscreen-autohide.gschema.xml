@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.fullscreen-autohide"
+          path="/org/gnome/shell/extensions/fullscreen-autohide/">
+
+    <key name="hide-delay" type="i">
+      <default>500</default>
+      <summary>Hide delay (ms)</summary>
+      <description>
+        Milliseconds to wait after a window enters fullscreen before hiding
+        the panel. Set to 0 for an instant hide.
+      </description>
+    </key>
+
+    <key name="animation-duration" type="i">
+      <default>200</default>
+      <summary>Animation duration (ms)</summary>
+      <description>
+        Duration of the slide animation when hiding or showing the panel.
+        Set to 0 to disable animations entirely.
+      </description>
+    </key>
+
+    <key name="blacklisted-apps" type="as">
+      <default>[]</default>
+      <summary>Blacklisted applications</summary>
+      <description>
+        List of application IDs (WM_CLASS) for which the panel will NOT be
+        hidden even when the window is in fullscreen mode. Example: 'firefox',
+        'vlc'.
+      </description>
+    </key>
+
+    <key name="enable-hot-edge" type="b">
+      <default>true</default>
+      <summary>Enable hot-edge reveal</summary>
+      <description>
+        When true, moving the mouse to the very top of the screen while the
+        panel is hidden will temporarily reveal it for 2 seconds.
+      </description>
+    </key>
+
+  </schema>
+</schemalist>

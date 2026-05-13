@@ -1,0 +1,13 @@
+{
+    "uuid": "fullscreen-autohide@surajsarkar",
+    "name": "Fullscreen Auto-Hide Top Bar",
+    "description": "Automatically hides the top panel when the focused window enters fullscreen. Features slide animation, configurable delay, app blacklist, and hot-edge reveal.",
+    "shell-version": [
+        "45",
+        "46",
+        "47"
+    ],
+    "settings-schema": "org.gnome.shell.extensions.fullscreen-autohide",
+    "url": "",
+    "version": 1
+}
