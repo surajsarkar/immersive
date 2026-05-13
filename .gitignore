@@ -1,0 +1,16 @@
+# GNOME Shell Extension generated files
+schemas/gschemas.compiled
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Node/JS (if any tools are used later)
+node_modules/
+package-lock.json
+
+# Development tools
+.vscode/
+.idea/
+*.swp
+*.swo

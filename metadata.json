@@ -8,6 +8,6 @@
         "47"
     ],
     "settings-schema": "org.gnome.shell.extensions.fullscreen-autohide",
-    "url": "",
+    "url": "https://github.com/surajsarkar/fullscreen-autohide",
     "version": 1
 }
